@@ -4,8 +4,8 @@
 <text x="784" y="30" text-anchor="end" fill="#59636e">each card has its own scale</text>
 <rect x="16" y="48" width="768" height="200" rx="6" fill="none" stroke="#e6e6e3"/>
 <text x="30" y="72" font-weight="600" fill="#1f2328">All plugins</text>
-<text x="30" y="100" font-size="22" font-weight="600" fill="#1f2328">3,061</text>
-<text x="103" y="100" font-weight="600" fill="#59636e">+135 in 7 days</text>
+<text x="30" y="100" font-size="22" font-weight="600" fill="#1f2328">3,092</text>
+<text x="103" y="100" font-weight="600" fill="#59636e">+146 in 7 days</text>
 <line x1="30" x2="770" y1="220" y2="220" stroke="#e6e6e3"/>
 <rect x="43.5" y="179.8" width="40.4" height="40.2" fill="#eb6834"/>
 <rect x="43.5" y="164.7" width="40.4" height="15.0" fill="#eda100"/>
@@ -76,16 +76,17 @@
 <rect x="648.9" y="184.2" width="40.4" height="1.1" fill="#1baf7a"/>
 <text x="669.1" y="179.2" text-anchor="middle" fill="#59636e">131</text>
 <text x="669.1" y="236" text-anchor="middle" fill="#59636e">Nov 30</text>
-<rect x="716.2" y="219.5" width="40.4" height="0.5" fill="#eb6834"/>
-<rect x="716.2" y="217.3" width="40.4" height="2.2" fill="#eda100"/>
-<rect x="716.2" y="216.7" width="40.4" height="0.5" fill="#2a78d6"/>
-<rect x="716.2" y="214.3" width="40.4" height="2.5" fill="#e87ba4"/>
-<text x="736.4" y="209.3" text-anchor="middle" fill="#59636e">21</text>
+<rect x="716.2" y="218.1" width="40.4" height="1.9" fill="#eb6834"/>
+<rect x="716.2" y="212.9" width="40.4" height="5.2" fill="#eda100"/>
+<rect x="716.2" y="211.2" width="40.4" height="1.6" fill="#2a78d6"/>
+<rect x="716.2" y="206.6" width="40.4" height="4.7" fill="#e87ba4"/>
+<rect x="716.2" y="205.8" width="40.4" height="0.8" fill="#1baf7a"/>
+<text x="736.4" y="200.8" text-anchor="middle" fill="#59636e">52</text>
 <text x="736.4" y="236" text-anchor="middle" fill="#59636e">Dec 7</text>
 <rect x="16" y="264" width="376" height="176" rx="6" fill="none" stroke="#e6e6e3"/>
 <text x="30" y="288" font-weight="600" fill="#1f2328">Project Manager with Time Tracking</text>
-<text x="30" y="316" font-size="22" font-weight="600" fill="#1f2328">1,338</text>
-<text x="103" y="316" font-weight="600" fill="#59636e">+22 in 7 days</text>
+<text x="30" y="316" font-size="22" font-weight="600" fill="#1f2328">1,343</text>
+<text x="103" y="316" font-weight="600" fill="#59636e">+25 in 7 days</text>
 <line x1="30" x2="378" y1="412" y2="412" stroke="#e6e6e3"/>
 <rect x="36.3" y="346.0" width="19.0" height="66.0" fill="#eb6834"/>
 <text x="45.8" y="341.0" text-anchor="middle" fill="#59636e">147</text>
@@ -112,13 +113,13 @@
 <text x="298.9" y="428" text-anchor="middle" fill="#59636e">Nov 23</text>
 <rect x="321.1" y="402.6" width="19.0" height="9.4" fill="#eb6834"/>
 <text x="330.5" y="397.6" text-anchor="middle" fill="#59636e">21</text>
-<rect x="352.7" y="411.1" width="19.0" height="0.9" fill="#eb6834"/>
-<text x="362.2" y="406.1" text-anchor="middle" fill="#59636e">2</text>
+<rect x="352.7" y="408.9" width="19.0" height="3.1" fill="#eb6834"/>
+<text x="362.2" y="403.9" text-anchor="middle" fill="#59636e">7</text>
 <text x="362.2" y="428" text-anchor="middle" fill="#59636e">Dec 7</text>
 <rect x="408" y="264" width="376" height="176" rx="6" fill="none" stroke="#e6e6e3"/>
 <text x="422" y="288" font-weight="600" fill="#1f2328">Smart RTL</text>
-<text x="422" y="316" font-size="22" font-weight="600" fill="#1f2328">875</text>
-<text x="469" y="316" font-weight="600" fill="#59636e">+46 in 7 days</text>
+<text x="422" y="316" font-size="22" font-weight="600" fill="#1f2328">886</text>
+<text x="469" y="316" font-weight="600" fill="#59636e">+41 in 7 days</text>
 <line x1="422" x2="770" y1="412" y2="412" stroke="#e6e6e3"/>
 <rect x="428.3" y="391.4" width="19.0" height="20.6" fill="#eda100"/>
 <text x="437.8" y="386.4" text-anchor="middle" fill="#59636e">55</text>
@@ -145,13 +146,13 @@
 <text x="690.9" y="428" text-anchor="middle" fill="#59636e">Nov 23</text>
 <rect x="713.1" y="393.6" width="19.0" height="18.4" fill="#eda100"/>
 <text x="722.5" y="388.6" text-anchor="middle" fill="#59636e">49</text>
-<rect x="744.7" y="409.0" width="19.0" height="3.0" fill="#eda100"/>
-<text x="754.2" y="404.0" text-anchor="middle" fill="#59636e">8</text>
+<rect x="744.7" y="404.9" width="19.0" height="7.1" fill="#eda100"/>
+<text x="754.2" y="399.9" text-anchor="middle" fill="#59636e">19</text>
 <text x="754.2" y="428" text-anchor="middle" fill="#59636e">Dec 7</text>
 <rect x="16" y="456" width="376" height="176" rx="6" fill="none" stroke="#e6e6e3"/>
 <text x="30" y="480" font-weight="600" fill="#1f2328">Shamsi Date Converter</text>
-<text x="30" y="508" font-size="22" font-weight="600" fill="#1f2328">614</text>
-<text x="77" y="508" font-weight="600" fill="#59636e">+11 in 7 days</text>
+<text x="30" y="508" font-size="22" font-weight="600" fill="#1f2328">618</text>
+<text x="77" y="508" font-weight="600" fill="#59636e">+14 in 7 days</text>
 <line x1="30" x2="378" y1="604" y2="604" stroke="#e6e6e3"/>
 <rect x="36.3" y="565.8" width="19.0" height="38.2" fill="#2a78d6"/>
 <text x="45.8" y="560.8" text-anchor="middle" fill="#59636e">11</text>
@@ -178,13 +179,13 @@
 <text x="298.9" y="620" text-anchor="middle" fill="#59636e">Nov 23</text>
 <rect x="321.1" y="558.8" width="19.0" height="45.2" fill="#2a78d6"/>
 <text x="330.5" y="553.8" text-anchor="middle" fill="#59636e">13</text>
-<rect x="352.7" y="597.1" width="19.0" height="6.9" fill="#2a78d6"/>
-<text x="362.2" y="592.1" text-anchor="middle" fill="#59636e">2</text>
+<rect x="352.7" y="583.2" width="19.0" height="20.8" fill="#2a78d6"/>
+<text x="362.2" y="578.2" text-anchor="middle" fill="#59636e">6</text>
 <text x="362.2" y="620" text-anchor="middle" fill="#59636e">Dec 7</text>
 <rect x="408" y="456" width="376" height="176" rx="6" fill="none" stroke="#e6e6e3"/>
 <text x="422" y="480" font-weight="600" fill="#1f2328">Prompt Shelf</text>
-<text x="422" y="508" font-size="22" font-weight="600" fill="#1f2328">127</text>
-<text x="469" y="508" font-weight="600" fill="#59636e">+53 in 7 days</text>
+<text x="422" y="508" font-size="22" font-weight="600" fill="#1f2328">135</text>
+<text x="469" y="508" font-weight="600" fill="#59636e">+60 in 7 days</text>
 <line x1="422" x2="770" y1="604" y2="604" stroke="#e6e6e3"/>
 <text x="437.8" y="599.0" text-anchor="middle" fill="#59636e">0</text>
 <text x="437.8" y="620" text-anchor="middle" fill="#59636e">Sep 28</text>
@@ -210,13 +211,13 @@
 <text x="690.9" y="620" text-anchor="middle" fill="#59636e">Nov 23</text>
 <rect x="713.1" y="538.0" width="19.0" height="66.0" fill="#e87ba4"/>
 <text x="722.5" y="533.0" text-anchor="middle" fill="#59636e">44</text>
-<rect x="744.7" y="590.5" width="19.0" height="13.5" fill="#e87ba4"/>
-<text x="754.2" y="585.5" text-anchor="middle" fill="#59636e">9</text>
+<rect x="744.7" y="578.5" width="19.0" height="25.5" fill="#e87ba4"/>
+<text x="754.2" y="573.5" text-anchor="middle" fill="#59636e">17</text>
 <text x="754.2" y="620" text-anchor="middle" fill="#59636e">Dec 7</text>
 <rect x="16" y="648" width="376" height="176" rx="6" fill="none" stroke="#e6e6e3"/>
 <text x="30" y="672" font-weight="600" fill="#1f2328">Codecks Bridge</text>
-<text x="30" y="700" font-size="22" font-weight="600" fill="#1f2328">107</text>
-<text x="77" y="700" font-weight="600" fill="#59636e">+3 in 7 days</text>
+<text x="30" y="700" font-size="22" font-weight="600" fill="#1f2328">110</text>
+<text x="77" y="700" font-weight="600" fill="#59636e">+6 in 7 days</text>
 <line x1="30" x2="378" y1="796" y2="796" stroke="#e6e6e3"/>
 <rect x="36.3" y="754.8" width="19.0" height="41.2" fill="#1baf7a"/>
 <text x="45.8" y="749.8" text-anchor="middle" fill="#59636e">5</text>
@@ -243,6 +244,7 @@
 <text x="298.9" y="812" text-anchor="middle" fill="#59636e">Nov 23</text>
 <rect x="321.1" y="763.0" width="19.0" height="33.0" fill="#1baf7a"/>
 <text x="330.5" y="758.0" text-anchor="middle" fill="#59636e">4</text>
-<text x="362.2" y="791.0" text-anchor="middle" fill="#59636e">0</text>
+<rect x="352.7" y="771.2" width="19.0" height="24.8" fill="#1baf7a"/>
+<text x="362.2" y="766.2" text-anchor="middle" fill="#59636e">3</text>
 <text x="362.2" y="812" text-anchor="middle" fill="#59636e">Dec 7</text>
 </svg>
