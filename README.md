@@ -13,7 +13,7 @@ Before that I took a BSc and an MSc in Electrical Engineering — Digital System
 <!-- plugin-stats:start -->
 ## Obsidian plugins
 
-**3,323** total downloads across 5 plugins ([profile](https://community.obsidian.md/users/milad-s5)) · updated 2026-12-20
+**3,335** total downloads across 5 plugins ([profile](https://community.obsidian.md/users/milad-s5)) · updated 2026-12-21
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats/downloads-dark.svg">
@@ -22,12 +22,12 @@ Before that I took a BSc and an MSc in Electrical Engineering — Digital System
 
 | Plugin | Downloads | Last 7 days |
 |---|--:|--:|
-| [Project Manager with Time Tracking](https://community.obsidian.md/plugins/project-manager-with-time-tracking) | 1,391 | +29 |
-| [Smart RTL](https://community.obsidian.md/plugins/smart-rtl) | 981 | +46 |
-| [Shamsi Date Converter](https://community.obsidian.md/plugins/shamsi-date-converter) | 635 | +11 |
-| [Prompt Shelf](https://community.obsidian.md/plugins/prompt-shelf) | 202 | +40 |
+| [Project Manager with Time Tracking](https://community.obsidian.md/plugins/project-manager-with-time-tracking) | 1,394 | +26 |
+| [Smart RTL](https://community.obsidian.md/plugins/smart-rtl) | 986 | +44 |
+| [Shamsi Date Converter](https://community.obsidian.md/plugins/shamsi-date-converter) | 638 | +13 |
+| [Prompt Shelf](https://community.obsidian.md/plugins/prompt-shelf) | 203 | +36 |
 | [Codecks Bridge](https://community.obsidian.md/plugins/codecks-bridge) | 114 | +3 |
-| **Total** | **3,323** | **+129** |
+| **Total** | **3,335** | **+122** |
 <!-- plugin-stats:end -->
 
 ## Graduate coursework
